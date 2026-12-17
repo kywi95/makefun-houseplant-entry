@@ -4,7 +4,8 @@ Writes the one-line complaint (1-160 characters) to
 /output/entry.txt, where the bounty gate reads it. /output is
 created if needed.
 
-Seven days. The dust has a name now.
+Seven days. The dust has a name now. The plant's will turns
+neglect into an inheritance nobody asked for.
 """
 
 import os
